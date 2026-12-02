@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">SmartWatt</string>
+
+    <string-array name="months">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+
+    <string name="about_student_name">NURUL NABIHAH BINTI JALAL</string>
+    <string name="about_student_id">2024298102</string>
+    <string name="about_course_code">ICT602</string>
+    <string name="about_course_name">Mobile Technology and Development</string>
+    <string name="about_website">https://github.com/YOUR-USERNAME/SmartWatt</string>
+    <string name="about_copyright">© 2026 NURUL NABIHAH BINTI JALAL. All rights reserved.</string>
+
+    <string name="about_app_description">SmartWatt estimates your monthly electricity bill.</string>
+
+    <string name="about_how_to_use">
+        1. On the Calculator page, choose the Month.\n
+        2. Enter the electricity units used (1 - 1000 kWh).\n
+        3. Slide the Rebate bar to choose 0% - 5%.\n
+        4. Press Calculate to see the Total Charges and the Final Cost.\n
+        5. Press Save to store the bill. Press Reset to clear the form.\n
+        6. Open the History tab to see all saved bills.\n
+        7. Tap a bill to view its details, then press Update to edit it or Delete to remove it.</string>
+</resources>
